@@ -1,0 +1,104 @@
+const flashcards = [
+  {
+    id: 1,
+    question: "What is JavaScript?",
+    answer: "JavaScript is a programming language used to make web pages interactive."
+  },
+  {
+    id: 2,
+    question: "What are the different data types in JavaScript?",
+    answer: "String, Number, Boolean, Undefined, Null, BigInt, and Symbol."
+  },
+  {
+    id: 3,
+    question: "What is the difference between let, const, and var?",
+    answer: "They declare variables. Let and const are block-scoped, while var is function-scoped."
+  },
+  {
+    id: 4,
+    question: "What is an array?",
+    answer: "An array is an ordered collection of values stored in a single variable."
+  },
+  {
+    id: 5,
+    question: "What is an object in JavaScript?",
+    answer: "An object is a collection of key-value pairs."
+  },
+  {
+    id: 6,
+    question: "What is a function?",
+    answer: "A reusable block of code designed to perform a particular task."
+  },
+  {
+    id: 7,
+    question: "What is the DOM?",
+    answer: "The Document Object Model represents an HTML document as a tree of objects."
+  },
+  {
+    id: 8,
+    question: "What does addEventListener() do?",
+    answer: "It attaches an event handler to an HTML element."
+  },
+  {
+    id: 9,
+    question: "What is the difference between == and ===?",
+    answer: "== compares values with type conversion, while === compares values and types."
+  },
+  {
+    id: 10,
+    question: "What is an arrow function?",
+    answer: "A shorter syntax for writing functions using the => operator."
+  },
+  {
+    id: 11,
+    question: "What is a callback function?",
+    answer: "A function passed as an argument to another function."
+  },
+  {
+    id: 12,
+    question: "What is a Promise?",
+    answer: "An object representing the eventual success or failure of an asynchronous operation."
+  },
+  {
+    id: 13,
+    question: "What does async/await do?",
+    answer: "It provides a cleaner way to write and handle asynchronous JavaScript code."
+  },
+  {
+    id: 14,
+    question: "What is JSON?",
+    answer: "JavaScript Object Notation is a lightweight format for storing and exchanging data."
+  },
+  {
+    id: 15,
+    question: "What does JSON.stringify() do?",
+    answer: "It converts a JavaScript value into a JSON string."
+  },
+  {
+    id: 16,
+    question: "What does JSON.parse() do?",
+    answer: "It converts a JSON string into a JavaScript value."
+  },
+  {
+    id: 17,
+    question: "What is localStorage?",
+    answer: "A browser storage mechanism that saves data without an automatic expiration date."
+  },
+  {
+    id: 18,
+    question: "What is the spread operator?",
+    answer: "The ... operator expands iterable values or object properties."
+  },
+  {
+    id: 19,
+    question: "What is destructuring?",
+    answer: "A syntax for extracting values from arrays or properties from objects."
+  },
+  {
+    id: 20,
+    question: "What is the difference between map() and filter()?",
+    answer: "map() transforms every element, while filter() returns elements that satisfy a condition."
+  }
+];
+
+export default flashcards;
