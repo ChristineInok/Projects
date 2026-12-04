@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import './App.css';
-import flashcards from './flashcards';
+import ProgressBar from './components/progress-bar';
+import FlashCard from './components/flashcard';
 
 function Intro({ onGetStarted }) {
   return (
@@ -30,8 +31,7 @@ function App() {
         <Intro onGetStarted={() => setShowIntro(false)} />
       ) : (
         <div>
-          <h1>JavaScript Flash Cards</h1>
-          <p>You have {flashcards.length} flashcards to study!</p>
+          <ProgressBar/>
         </div>
       )}
     </div>
